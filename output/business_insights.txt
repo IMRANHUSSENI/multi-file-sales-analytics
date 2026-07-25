@@ -1,0 +1,17 @@
+
+BUSINESS INSIGHTS
+====================
+
+1. Total sales generated were ₹415,500.
+
+2. The best-performing product by revenue was
+   Laptop, generating ₹300,000.
+
+3. The top salesperson was
+   Ali, generating ₹316,500.
+
+4. The strongest sales month was
+   2026-01, with sales of ₹228,500.
+
+5. The product sold in the highest quantity was
+   Laptop, with 9 units sold.

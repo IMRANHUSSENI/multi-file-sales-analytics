@@ -1,0 +1,17 @@
+
+SALES SUMMARY
+====================
+
+Total Sales: ₹415500
+
+Best Product by Revenue: Laptop
+Best Product Revenue: ₹300000
+
+Top Salesperson: Ali
+Top Salesperson Sales: ₹316500
+
+Best Month: 2026-01
+Best Month Sales: ₹228500
+
+Best Product by Quantity: Laptop
+Quantity Sold: 9

@@ -1,0 +1,13 @@
+
+DATA CLEANING REPORT
+====================
+
+Files Successfully Processed: 3
+Files Failed: 0
+
+Rows Before Cleaning: 15
+Missing Values Before Cleaning: 3
+Missing Values After Cleaning: 0
+
+Final Rows: 15
+Final Columns: 7
